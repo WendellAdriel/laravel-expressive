@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://github.com/wendelladriel/laravel-expressive/raw/main/art/banner.png" alt="Expressive" height="300"/>
+    <img src="https://github.com/wendelladriel/laravel-expressive/raw/main/docs/public/icon.png" alt="Expressive" height="160"/>
     <p>
         <h1>Expressive</h1>
         Typed Objects for Eloquent
