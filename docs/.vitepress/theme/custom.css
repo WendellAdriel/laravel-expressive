@@ -1,43 +1,266 @@
+/* Typeset: letterpress ink on cream stock, with a vermilion second colour. */
 :root {
-  --vp-font-family-base: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
-  --vp-font-family-mono: 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --vp-font-family-base: 'Inter Tight', ui-sans-serif, system-ui, sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --ts-font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+
+  --ts-ink: #1c1917;
+  --ts-vermilion: #b91c0f;
+  --ts-vermilion-soft: rgba(185, 28, 15, 0.08);
+  --ts-rule: rgba(28, 25, 23, 0.16);
 
   --vp-c-brand-1: #b91c0f;
-  --vp-c-brand-2: #dc220f;
-  --vp-c-brand-3: #f59b66;
-  --vp-c-brand-soft: rgba(220, 34, 15, 0.16);
+  --vp-c-brand-2: #d0301f;
+  --vp-c-brand-3: #e2483a;
+  --vp-c-brand-soft: rgba(185, 28, 15, 0.1);
+
+  --vp-c-bg: #faf6ef;
+  --vp-c-bg-alt: #f3ede2;
+  --vp-c-bg-soft: #eee6d7;
+  --vp-c-divider: #e4dccd;
+  --vp-c-text-1: #1c1917;
+
+  --vp-home-hero-name-color: var(--ts-ink);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(185, 28, 15, 0.22), rgba(28, 25, 23, 0.08) 55%, transparent 70%);
+  --vp-home-hero-image-filter: blur(60px);
+
+  --vp-button-brand-bg: var(--ts-ink);
+  --vp-button-brand-hover-bg: #3a3431;
+  --vp-button-brand-active-bg: #000;
+  --vp-button-alt-bg: transparent;
+  --vp-button-alt-border: var(--ts-ink);
+  --vp-button-alt-hover-bg: var(--ts-vermilion-soft);
+  --vp-button-alt-hover-border: var(--ts-vermilion);
+  --vp-button-alt-text: var(--ts-ink);
+  --vp-button-alt-hover-text: var(--ts-vermilion);
+
+  --vp-custom-block-tip-bg: var(--ts-vermilion-soft);
+  --vp-custom-block-tip-border: transparent;
 }
 
 .dark {
-  --vp-c-brand-1: #f59b66;
-  --vp-c-brand-2: #ef483c;
-  --vp-c-brand-3: #dc220f;
-  --vp-c-brand-soft: rgba(239, 72, 60, 0.18);
+  --ts-ink: #f2ebdf;
+  --ts-vermilion: #f0634f;
+  --ts-vermilion-soft: rgba(240, 99, 79, 0.1);
+  --ts-rule: rgba(242, 235, 223, 0.14);
+
+  --vp-c-bg: #161412;
+  --vp-c-bg-alt: #110f0e;
+  --vp-c-bg-soft: #1e1b18;
+  --vp-c-bg-elv: #1e1b18;
+  --vp-c-divider: #2c2824;
+  --vp-c-gutter: #0b0a09;
+  --vp-c-text-1: #f2ebdf;
+
+  --vp-c-brand-1: #f0634f;
+  --vp-c-brand-2: #e2483a;
+  --vp-c-brand-3: #d0301f;
+  --vp-c-brand-soft: rgba(240, 99, 79, 0.14);
+
+  --vp-button-brand-bg: #f2ebdf;
+  --vp-button-brand-hover-bg: #ffffff;
+  --vp-button-brand-active-bg: #e2d9c9;
+  --vp-button-brand-text: #161412;
+  --vp-button-brand-hover-text: #161412;
+  --vp-button-brand-active-text: #161412;
 }
 
-body,
-.VPNav,
-.VPSidebar,
-.VPDoc,
-.VPDocAside,
-.vp-doc {
-  font-family: var(--vp-font-family-base);
-}
-
+/* Display serif for headings, like a book's chapter openers. */
 .vp-doc h1,
 .vp-doc h2,
 .vp-doc h3,
-.vp-doc h4,
-.vp-doc h5,
-.vp-doc h6 {
-  font-family: var(--vp-font-family-base);
-  font-weight: 700;
-  letter-spacing: -0.02em;
+.VPHero .name,
+.VPHero .text,
+.VPFeature .title {
+  font-family: var(--ts-font-display);
+  font-weight: 400;
+  letter-spacing: 0;
 }
 
-.vp-doc code,
-.vp-doc pre,
-.vp-doc kbd,
-.vp-doc samp {
+.vp-doc h1 {
+  font-size: 44px;
+  line-height: 1.1;
+}
+
+.vp-doc h2 {
+  font-size: 32px;
+  border-top: 1px solid var(--ts-rule);
+}
+
+.vp-doc h3 {
+  font-size: 24px;
+}
+
+.VPHero .name {
+  font-size: 84px;
+  line-height: 0.95;
+}
+
+.VPHero .text {
+  font-style: italic;
+  color: var(--ts-vermilion);
+  line-height: 1.1;
+}
+
+.VPHero .name,
+.VPHero .text {
+  text-wrap: balance;
+}
+
+/* Feature cards are entries in a table of contents. */
+.VPFeatures .items {
+  border-top: 2px solid var(--ts-ink);
+}
+
+.VPHome .VPFeatures .VPFeature {
+  border: none;
+  border-bottom: 1px solid var(--ts-rule);
+  border-radius: 0;
+  background: transparent;
+}
+
+.VPFeature .box {
+  padding: 22px 8px 26px;
+}
+
+.VPFeature .title {
+  font-size: 26px;
+  line-height: 1.15;
+}
+
+.VPFeatures .item {
+  counter-increment: ts-chapter;
+}
+
+.VPFeatures .container {
+  counter-reset: ts-chapter;
+}
+
+.VPFeature .title::before {
+  content: counter(ts-chapter, upper-roman) '. ';
+  color: var(--ts-vermilion);
+}
+
+/* Tables are set like a book's appendix. */
+.vp-doc table {
+  border-collapse: collapse;
+  border-top: 2px solid var(--ts-ink);
+  border-bottom: 2px solid var(--ts-ink);
+}
+
+.vp-doc th {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: transparent;
+  border-bottom: 1px solid var(--ts-ink);
+}
+
+.vp-doc td,
+.vp-doc th {
+  border-left: none;
+  border-right: none;
+}
+
+.vp-doc tr:nth-child(2n) {
+  background: transparent;
+}
+
+.vp-doc :not(pre) > code {
+  color: var(--ts-vermilion);
+  background: var(--ts-vermilion-soft);
+  border-radius: 2px;
+}
+
+.vp-doc blockquote {
+  border-left: 3px solid var(--ts-vermilion);
+  font-family: var(--ts-font-display);
+  font-size: 20px;
+  font-style: italic;
+}
+
+/* The facing pages under the hero: a model and its Expressive object. */
+.ts-spread {
+  max-width: 1152px;
+  margin: 8px auto 0;
+  padding: 0 24px 48px;
+}
+
+.ts-spread-label {
+  font-family: var(--ts-font-display);
+  font-size: 22px;
+  font-style: italic;
+  color: var(--vp-c-text-2);
+  margin-bottom: 14px;
+}
+
+.ts-spread-book {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--ts-rule);
+  background: var(--vp-c-bg-alt);
+  box-shadow: 0 24px 40px -32px rgba(28, 25, 23, 0.6);
+}
+
+.ts-spread-page {
+  margin: 0;
+  padding: 26px 30px 30px;
+  min-width: 0;
+}
+
+.ts-spread-page + .ts-spread-page {
+  border-left: 1px solid var(--ts-rule);
+  background: linear-gradient(90deg, rgba(28, 25, 23, 0.06), transparent 36px);
+}
+
+.ts-spread-page figcaption {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-family: var(--ts-font-display);
+  font-size: 24px;
+  color: var(--ts-ink);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--ts-rule);
+}
+
+.ts-spread-folio {
+  font-style: italic;
+  color: var(--ts-vermilion);
+}
+
+.ts-spread pre {
+  margin: 0;
+  overflow-x: auto;
+}
+
+.ts-spread code {
   font-family: var(--vp-font-family-mono);
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--vp-c-text-1);
+}
+
+@media (max-width: 768px) {
+  .ts-spread-book {
+    grid-template-columns: 1fr;
+  }
+
+  .ts-spread-page + .ts-spread-page {
+    border-left: none;
+    border-top: 1px solid var(--ts-rule);
+    background: none;
+  }
+
+  .VPHero .name {
+    font-size: 56px;
+  }
+}
+
+/* PHP reads better without arrow ligatures. */
+code,
+pre {
+  font-variant-ligatures: none;
 }
