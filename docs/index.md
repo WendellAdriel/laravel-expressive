@@ -2,12 +2,12 @@
 layout: home
 
 hero:
-  name: Expressive
+  name: Expressive for Laravel PHP
   text: Typed objects for Eloquent
   tagline: Turn Eloquent models into small typed PHP objects for the rest of your application, and hand them back to Eloquent when it is time to save.
   image:
     src: /hero.webp
-    alt: Expressive
+    alt: Expressive for Laravel PHP
   actions:
     - theme: brand
       text: Get started

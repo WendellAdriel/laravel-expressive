@@ -1,8 +1,8 @@
 <div align="center">
-    <img src="/banner.png" alt="Expressive" style="width: 520px; max-width: 100%; height: auto; margin-bottom: 2rem;">
+    <img src="/banner.png" alt="Expressive for Laravel PHP" style="width: 520px; max-width: 100%; height: auto; margin-bottom: 2rem;">
 </div>
 
-# Expressive
+# Expressive for Laravel PHP
 
 - [Introduction](#introduction)
 - [When to use Expressive](#when-to-use-expressive)

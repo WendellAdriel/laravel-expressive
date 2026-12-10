@@ -4,7 +4,7 @@ const configuredBase = process.env.VITEPRESS_BASE ?? '/'
 const base = configuredBase.endsWith('/') ? configuredBase : `${configuredBase}/`
 
 export default defineConfig({
-  title: 'Expressive',
+  title: 'Expressive for Laravel PHP',
   description: 'Typed Objects for Eloquent',
   base,
   head: [
@@ -16,11 +16,11 @@ export default defineConfig({
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
     ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: 'Expressive' }],
+    ['meta', { property: 'og:title', content: 'Expressive for Laravel PHP' }],
     ['meta', { property: 'og:description', content: 'Typed Objects for Eloquent' }],
     ['meta', { property: 'og:image', content: 'https://laravel-expressive.wendelladriel.com/banner.png' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: 'Expressive' }],
+    ['meta', { name: 'twitter:title', content: 'Expressive for Laravel PHP' }],
     ['meta', { name: 'twitter:description', content: 'Typed Objects for Eloquent' }],
     ['meta', { name: 'twitter:image', content: 'https://laravel-expressive.wendelladriel.com/banner.png' }],
   ],
