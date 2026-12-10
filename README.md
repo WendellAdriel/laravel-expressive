@@ -1,7 +1,7 @@
 <div align="center">
-    <img src="https://github.com/wendelladriel/laravel-expressive/raw/main/docs/public/icon.png" alt="Expressive" height="160"/>
+    <img src="https://github.com/wendelladriel/laravel-expressive/raw/main/docs/public/icon.png" alt="Expressive for Laravel PHP" height="160"/>
     <p>
-        <h1>Expressive</h1>
+        <h1>Expressive for Laravel PHP</h1>
         Typed Objects for Eloquent
     </p>
 </div>
